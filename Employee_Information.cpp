@@ -1,7 +1,3 @@
-// Erinn Aemery A. Pineda
-// 8 - Adelfa
-// Computer Science 2 Quarter 1 AA3
-
 #include <iostream>
 using namespace std;
 
